@@ -1,29 +1,29 @@
-# 🕵️‍♀️ Claims Fraud Detection Model
+#  Claims Fraud Detection Model
 
 This project uses a synthetic insurance dataset to detect potentially fraudulent claims using supervised machine learning techniques. The goal is to simulate real-world fraud detection workflows often used by insurers and analysts.
 
-# 📊 Features
+# Features
 
 - Generates a synthetic dataset of insurance claims
 - Encodes categorical data for modeling
 - Trains a Decision Tree Classifier to predict fraud
 - Evaluates model performance using precision, recall, and confusion matrix
 
-# 🛠️ Technologies Used
+#  Technologies Used
 
 - Python
 - pandas, numpy
 - scikit-learn
 - matplotlib
 
-# 📁 Project Structure
+#  Project Structure
 
 fraud_model.py # Main script for data generation, training, and evaluation
 claims_data.csv # Synthetic dataset (auto-generated)
 README.md # Project overview
 
 
-# 🧪 How to Run
+#  How to Run
 
 1. Clone the repository:
    ```bash
