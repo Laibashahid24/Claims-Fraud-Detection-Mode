@@ -3,14 +3,14 @@
 This project uses a synthetic insurance dataset to detect potentially fraudulent claims using supervised machine learning techniques. The goal is to simulate real-world fraud detection workflows often used by insurers and analysts.
 
 # Features
+- Synthetic data generation, duplicate checks and missing-value imputation
+- Feature engineering, one-hot encoding and numeric scaling
+- Stratified 80/20 train/test split; preprocessing fitted on training data only
+- Logistic Regression and Decision Tree classifiers
+- Precision, recall, F1-score and confusion matrices
 
-- Generates a synthetic dataset of insurance claims
-- Encodes categorical data for modeling
-- Trains a Decision Tree Classifier to predict fraud
-- Evaluates model performance using precision, recall, and confusion matrix
 
 #  Technologies Used
-
 - Python
 - pandas, numpy
 - scikit-learn
